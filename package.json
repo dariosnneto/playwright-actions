@@ -1,0 +1,16 @@
+{
+  "name": "login-xp-playwright",
+  "version": "1.0.0",
+  "description": "Projeto de testes de login com Playwright",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "author": "Dario Neto",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.1"
+  }
+}
